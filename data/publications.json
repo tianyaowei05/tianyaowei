@@ -1,0 +1,40 @@
+[
+  {
+    "title": "Sparse Network Inference under Imperfect Detection and its Application to Ecological Networks",
+    "authors": [
+      "A. Zhang",
+      "T. Wei",
+      "M. J. Guerrero",
+      "C. A. Uribe"
+    ],
+    "venue": "IEEE Transactions on Signal Processing",
+    "status": "Submitted",
+    "year": 2026,
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2604.18820"
+      }
+    ]
+  },
+  {
+    "title": "No Labels, No Problem: An Unsupervised Criterion for Graph Learning Evaluation and Selection",
+    "authors": [
+      "M. J. Guerrero",
+      "T. Wei",
+      "A. Einizade",
+      "J. H. Giraldo",
+      "C. A. Uribe",
+      "C. V. Isaza Narváez"
+    ],
+    "venue": "Engineering Applications of Artificial Intelligence",
+    "status": "Submitted",
+    "year": 2026,
+    "links": [
+      {
+        "label": "SSRN",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7269843"
+      }
+    ]
+  }
+]
