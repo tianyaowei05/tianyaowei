@@ -1,0 +1,19 @@
+{
+  "sections": [
+    {
+      "title": "Pets",
+      "pets": [
+        {
+          "name": "Mewmew",
+          "bio": "Born in China, September 2023 · She/her",
+          "image": {
+            "src": "./assets/personal/mewmew.webp",
+            "alt": "Mewmew the cat",
+            "width": 675,
+            "height": 900
+          }
+        }
+      ]
+    }
+  ]
+}
