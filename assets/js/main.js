@@ -161,20 +161,6 @@ function renderResources(row, resources) {
   list.hidden = !list.childElementCount;
 }
 
-function renderFigure(row, thumbnail, title) {
-  const href = webUrl(thumbnail?.src);
-  if (!href) return;
-
-  const figure = row.querySelector('.publication-figure');
-  const image = document.createElement('img');
-  image.alt = textValue(thumbnail.alt) || `Figure for ${title}`;
-  image.loading = 'lazy';
-  image.decoding = 'async';
-  image.addEventListener('error', () => image.remove(), { once: true });
-  image.src = href;
-  figure.append(image);
-}
-
 function renderPublication(entry, ownerNames) {
   const title = textValue(entry?.title);
   const isPlaceholder = entry?.placeholder === true;
@@ -195,7 +181,6 @@ function renderPublication(entry, ownerNames) {
   renderMetadata(row, textValue(entry.venue), textValue(entry.status), Number.isInteger(entry.year) ? entry.year : null);
   renderKeywords(row, textList(entry.keywords));
   renderResources(row, entry.links);
-  renderFigure(row, entry.thumbnail, title);
   return row;
 }
 
