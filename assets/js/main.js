@@ -35,6 +35,27 @@ function emailUrl(value) {
   return `mailto:${encodeURIComponent(email).replace('%40', '@')}`;
 }
 
+function createAboutParagraph(text) {
+  const paragraph = document.createElement('p');
+  let offset = 0;
+
+  for (const match of text.matchAll(/\[([^\[\]\r\n]+)\]\((https?:\/\/[^\s()<>]+)\)/gi)) {
+    const [markup, label, url] = match;
+    const href = webUrl(url);
+    if (!href) continue;
+
+    paragraph.append(text.slice(offset, match.index));
+    const link = document.createElement('a');
+    link.href = href;
+    link.textContent = label;
+    paragraph.append(link);
+    offset = match.index + markup.length;
+  }
+
+  paragraph.append(text.slice(offset));
+  return paragraph;
+}
+
 function renderProfile(profile) {
   if (!profile || typeof profile !== 'object') return;
 
@@ -52,11 +73,7 @@ function renderProfile(profile) {
 
   const about = textList(profile.about);
   if (about.length) {
-    const paragraphs = about.map((text) => {
-      const paragraph = document.createElement('p');
-      paragraph.textContent = text;
-      return paragraph;
-    });
+    const paragraphs = about.map(createAboutParagraph);
     document.querySelector('#profile-about').replaceChildren(...paragraphs);
   }
 
