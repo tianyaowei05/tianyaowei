@@ -336,6 +336,10 @@ main {
   min-width: 0;
 }
 
+.layout > main {
+  max-width: 68ch;
+}
+
 h1, h2, h3 {
   margin: 0;
   color: var(--heading);
@@ -350,7 +354,6 @@ h1 {
 }
 
 #profile-about {
-  max-width: 68ch;
   overflow-wrap: anywhere;
 }
 
