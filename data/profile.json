@@ -3,13 +3,15 @@
   "authorAliases": ["T. Wei"],
   "affiliation": "Rice University",
   "location": "Houston, Texas",
-  "bio": "Research bio forthcoming.",
+  "bio": "Undergraduate student interested in machine learning, optimization, and statistical inference.",
   "about": [
-    "I am Tianyao Wei, a senior student majoring in Operations Research at Rice University."
+    "I am a senior undergraduate student at Rice University majoring in Operations Research.",
+    "My interest lies at the intersection of mathematical optimization, machine learning, and statistical inference.",
+    "I am fortunate to be advised by [Prof. César A. Uribe](https://cauribe.rice.edu/) and [Prof. Tony Geng](https://www.tonytgeng.com/)."
   ],
   "photo": null,
   "links": {
-    "email": null,
+    "email": "tianyao.wei@rice.edu",
     "github": "https://github.com/tianyaowei05",
     "googleScholar": "https://scholar.google.com/citations?hl=en&user=E4fV1-cAAAAJ",
     "linkedin": null
